@@ -1,0 +1,22 @@
+[
+  {
+    "directory": "/Users/ho0897/ghq/github.com/NaruseNia/ordo-example/libs/mathlib",
+    "file": "/Users/ho0897/ghq/github.com/NaruseNia/ordo-example/libs/mathlib/src/mathlib.cpp",
+    "arguments": [
+      "clang++",
+      "-c",
+      "-std=c++20",
+      "-O0",
+      "-g",
+      "-Wall",
+      "-DMATHLIB_LOGGING=1",
+      "-I/Users/ho0897/ghq/github.com/NaruseNia/ordo-example/libs/mathlib/include",
+      "-MD",
+      "-MF",
+      "mathlib.d",
+      "-o",
+      "mathlib.o",
+      "/Users/ho0897/ghq/github.com/NaruseNia/ordo-example/libs/mathlib/src/mathlib.cpp"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "directory": "/Users/ho0897/ghq/github.com/NaruseNia/ordo-example/apps/demo",
+    "file": "/Users/ho0897/ghq/github.com/NaruseNia/ordo-example/apps/demo/src/main.cpp",
+    "arguments": [
+      "clang++",
+      "-c",
+      "-std=c++20",
+      "-O0",
+      "-g",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "-Wall",
+      "-DDEMO_COLOR=1",
+      "-I/Users/ho0897/ghq/github.com/NaruseNia/ordo-example/libs/mathlib/include",
+      "-MD",
+      "-MF",
+      "main.d",
+      "-o",
+      "main.o",
+      "/Users/ho0897/ghq/github.com/NaruseNia/ordo-example/apps/demo/src/main.cpp"
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+[workspace]
+members = ["libs/*", "apps/*"]
+
+[workspace.dependencies]
+m = { provider = "system" }
+pthread = { provider = "system" }
